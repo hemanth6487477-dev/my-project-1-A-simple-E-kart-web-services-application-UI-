@@ -1,0 +1,409 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+    text-decoration: none;
+}
+#navbar{
+    height: 60px;
+    background-color:#0f1111;
+   
+}
+button{
+    background-color: #f08804;
+}
+
+#logo{
+    color:yellow;
+    font-size:25px
+  
+}
+
+#logo:hover {
+    color: orange;
+}
+
+a:hover {
+    color: orange;
+}
+
+a{
+  
+    margin-right: 200px;
+     color: white;
+    }
+
+#in{
+  
+    height: 1800px;
+    width:170px;
+    ;
+    background-color:black
+}
+#categories-heading{
+    position: absolute;
+    top: 70px;
+    left: 10px;
+    font-size: 18px;
+    color: yellowgreen;
+    border-bottom: 2px solid yellowgreen;
+    padding: 8px 5px;
+    margin: 0;
+    font-weight: 600;
+}
+#space{
+    
+    
+    width: 1351px;
+    height: 1800px;
+    right: 100px;
+    background-color: rgb(3, 12, 41);
+   
+   
+    
+    
+}
+
+#sports{
+    position: absolute;
+    top: 120px;
+    left: 10px;
+    font-size: 20px;
+    border: 1px solid yellowgreen;
+}
+#fashion{
+    position: absolute;
+    top: 170px;
+    left: 10px;
+    font-size: 20px;
+    border: 1px solid yellowgreen;
+}
+#fashion-womens{
+    position: absolute;
+    top: 220px;
+    left: 10px;
+    font-size: 20px;
+    border: 1px solid yellowgreen;
+}
+#electronics{
+    position: absolute;
+    top: 270px;
+    left: 10px;
+    font-size: 20px;
+    border: 1px solid yellowgreen;
+}
+#home-kitchen{
+    position: absolute;
+    top: 320px;
+    left: 10px;
+    font-size: 20px;
+    border: 1px solid yellowgreen;
+}
+#books{
+    position: absolute;
+    top: 370px;
+    left: 10px;
+    font-size: 20px;
+    border: 1px solid yellowgreen;
+}
+#beauty{
+    position: absolute;
+    top: 420px;
+    left: 10px;
+    font-size: 20px;
+    border: 1px solid yellowgreen;
+}
+#kids-toys{
+    position: absolute;
+    top: 470px;
+    left: 10px;
+    font-size: 20px;
+    border: 1px solid yellowgreen;
+}
+
+#box1{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 200px;
+    top: 350px;
+    box-shadow: 0 0 15px white;
+    
+    
+}
+#box2{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 200px;
+    top: 369px;
+    box-shadow: 0 0 15px white;
+   
+}
+
+
+#box3{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 200px;
+    top: 388px;
+    box-shadow: 0 0 15px white;
+}
+
+
+#box4{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 200px;
+    top: 407px;
+    box-shadow: 0 0 15px white;
+
+    
+}
+
+
+#box5{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 575px;
+    bottom:850px;
+    box-shadow: 0 0 15px white;
+}
+
+
+#box6{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 575px;
+   bottom: 831px;
+   box-shadow: 0 0 15px white;
+}
+
+
+#box7{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 575px;
+    bottom: 812px;
+    box-shadow: 0 0 15px white;
+}
+#box8{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 575px ;
+    bottom: 793px;
+    box-shadow: 0 0 15px white;
+}
+
+
+#box9{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 950px;
+    bottom: 2049px;
+    box-shadow: 0 0 15px white;
+}
+#box10{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 950px;
+    bottom: 2030px;
+    box-shadow: 0 0 15px white;
+}
+#box11{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 950px;
+    bottom: 2011px;
+   box-shadow: 0 0 15px white;
+}
+#box12{
+    width: 300px;
+    height: 300px;
+    background: white;
+    position: relative;
+    left: 950px;
+    bottom: 1992px;
+   box-shadow: 0 0 15px white;
+}
+.box13{
+    width: 1050px;
+    height: 250px;
+    background: white;
+    position: relative;
+    left: 200px;
+    bottom: 3600px;
+    
+    box-shadow: 0 0 15px white;
+}
+
+
+#b1,
+#b4,
+#b7,
+#b10,
+#b13,
+#b16,
+#b19,
+#b22,
+#b25,
+#b28,
+#b31,
+#b34{
+    left: 230px;
+    bottom:10px;
+    position: relative;
+    
+}
+#b2,
+#b5,
+#b8,
+#b11,
+#b14,
+#b17,
+#b20,
+#b23,
+#b26,
+#b29,
+#b32,
+#b35{
+  bottom:10px;
+    position: relative;
+    left: 95px;
+   
+   
+
+}
+#b3,
+#b6,
+#b9,
+#b12,
+#b15,
+#b18,
+#b21,
+#b24,
+#b27,
+#b30,
+#b33,
+#b36{
+    bottom:35px;
+     position: relative;
+    left: 124px;
+   
+    
+}
+#shoe{
+    position: relative;
+    left:5px;
+    bottom: -30px;
+}
+
+#Ac{
+    position: relative;
+    left: -150px;
+    bottom: -20px;
+}
+#mobile{
+    position: relative;
+    left: 520px;
+    bottom: 180px;
+}
+#book{
+    position: relative;
+    left: 350px;
+    bottom: 180px;
+}
+footer {
+    width: 100%;
+    
+    background-color: black;
+    height: 300px;
+}
+
+#foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 30px;
+    color: white;
+    background-color: black;
+}
+
+#foot p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#foot a {
+    color: #f08804;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 8px;
+}
+
+.promo-link {
+    display: block;
+    position: relative;
+    left: 200px;
+    bottom: 3600px;
+    width: 1000px;
+    padding: 15px 20px;
+    background-color: #fff3cd;
+    border: 2px solid #f08804;
+    border-radius: 8px;
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.promo-link:hover {
+    background-color: #f08804;
+    color: white;
+}
+
+.promo-link span {
+    color: #f08804;
+    font-weight: 700;
+}
+
+.promo-link:hover span {
+    color: white;
+}
+
+
+.container{
+    width:100%;
+    max-width:1200px;
+}
+.container{
+    display:flex;
+    flex-wrap:wrap;
+}
+
